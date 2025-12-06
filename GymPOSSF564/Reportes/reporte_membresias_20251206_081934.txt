@@ -1,0 +1,103 @@
+===== GYM POSSF 564 - REPORTE MEMBRESIAS =====
+Generado por: admin
+Fecha de generacion: 06/12/2025 08:19:34
+
+Total de membresias: 19
+------------------------------------
+ID Cliente: 1
+Tipo: Oro
+Inicio: 06/12/2025
+Fin: 06/01/2026
+------------------------------------
+ID Cliente: 2
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 3
+Tipo: Oro
+Inicio: 06/12/2025
+Fin: 06/06/2026
+------------------------------------
+ID Cliente: 4
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 5
+Tipo: Bronce
+Inicio: 06/12/2025
+Fin: 06/01/2026
+------------------------------------
+ID Cliente: 6
+Tipo: Oro
+Inicio: 06/12/2025
+Fin: 06/06/2026
+------------------------------------
+ID Cliente: 7
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 8
+Tipo: Bronce
+Inicio: 06/12/2025
+Fin: 06/01/2026
+------------------------------------
+ID Cliente: 9
+Tipo: Oro
+Inicio: 06/12/2025
+Fin: 06/06/2026
+------------------------------------
+ID Cliente: 10
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 11
+Tipo: Bronce
+Inicio: 06/12/2025
+Fin: 06/01/2026
+------------------------------------
+ID Cliente: 12
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 13
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 14
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 15
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 16
+Tipo: Bronce
+Inicio: 06/12/2025
+Fin: 06/01/2026
+------------------------------------
+ID Cliente: 17
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+ID Cliente: 18
+Tipo: Oro
+Inicio: 06/12/2025
+Fin: 06/06/2026
+------------------------------------
+ID Cliente: 19
+Tipo: Plata
+Inicio: 06/12/2025
+Fin: 06/03/2026
+------------------------------------
+
+===== FIN DEL REPORTE =====

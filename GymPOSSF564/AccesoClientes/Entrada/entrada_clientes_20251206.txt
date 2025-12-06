@@ -1,0 +1,1 @@
+ID del cliente: 1, Nombre: Daniela, Apellidos: Garza, Hora de entrada: 2025-12-06T08:14:16.583093300

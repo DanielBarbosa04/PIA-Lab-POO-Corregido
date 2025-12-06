@@ -1,0 +1,30 @@
+===== GYM POSSF 564 - REPORTE EMPLEADOS =====
+Generado por: admin
+Fecha de generacion: 06/12/2025 08:19:05
+
+Total de empleados: 1
+------------------------------------
+
+Nombre: Sebastian
+Apellido: Flores
+Edad: 20
+ID: 0
+Puesto: Administrador
+------------------------------------
+
+===== FIN DEL REPORTE =====
+===== GYM POSSF 564 - REPORTE EMPLEADOS =====
+Generado por: admin
+Fecha de generacion: 06/12/2025 08:19:05
+
+Total de empleados: 1
+------------------------------------
+
+Nombre: Sebastian
+Apellido: Flores
+Edad: 20
+ID: 0
+Puesto: Administrador
+------------------------------------
+
+===== FIN DEL REPORTE =====

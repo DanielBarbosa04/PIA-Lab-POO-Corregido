@@ -1,0 +1,29 @@
+===== GYM POSSF 564 - REPORTE INVENTARIO =====
+Generado por: admin
+Fecha de generacion: 06/12/2025 08:19:18
+
+Total de productos: 3
+------------------------------------
+ID Producto: 3
+Nombre: Proteia
+Descripcion: proteina positva
+Categoria: Suplementos
+Cantidad: 40
+Precio Unitario: 200.0
+------------------------------------
+ID Producto: 4
+Nombre: playera deportiva
+Descripcion: playera
+Categoria: Accesorios
+Cantidad: 42
+Precio Unitario: 150.0
+------------------------------------
+ID Producto: 5
+Nombre: Proteina
+Descripcion: proteina 
+Categoria: Suplementos
+Cantidad: 39
+Precio Unitario: 150.0
+------------------------------------
+
+===== FIN DEL REPORTE =====

@@ -1,0 +1,4 @@
+VENTA | Fecha: 06/12/2025 | Cliente: Daniela | FechaHora: 2025-12-06T08:16:48.466442500
+ID: 5 | Nombre: Proteina | Categoria: Suplementos | Cantidad vendida: 5 | Precio: 150.00
+
+Total: 750.00
